@@ -161,3 +161,7 @@ const response = await Fetcher.get("https://example.com/api", {
 - 补 `DynamicFetcher` 的 Node / Chrome 插件桥接
 - 补 `StealthyFetcher` 的反检测适配层
 - 补代理轮换、失败回退与更完整的 E2E 验证
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
